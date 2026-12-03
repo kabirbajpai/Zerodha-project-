@@ -4,6 +4,7 @@ import Hero from "./Hero";
 import LeftSection from "./LeftSection";
 import RightSection from "./RightSection";
 import Universe from "./Universe";
+import { DASHBOARD_URL } from "../../config";
 
 function ProductsPage() {
   return (
@@ -13,8 +14,8 @@ function ProductsPage() {
         imageURL="/images/kite.png"
         productName="Kite"
         productDesription="Our ultra-fast flagship trading platform with streaming market data, advanced charts, an elegant UI, and more. Enjoy the Kite experience seamlessly on your Android and iOS devices."
-        tryDemo="http://localhost:3001"
-        learnMore="http://localhost:3001"
+        tryDemo={DASHBOARD_URL}
+        learnMore={DASHBOARD_URL}
         googlePlay="https://play.google.com/store/apps/details?id=com.zerodha.kite3"
         appStore="https://apps.apple.com/in/app/zerodha-kite-trade-invest/id1449453802"
       />
@@ -22,14 +23,14 @@ function ProductsPage() {
         imageURL="/images/console.png"
         productName="Console"
         productDesription="The central dashboard for your Zerodha account. Gain insights into your trades and investments with in-depth reports and visualisations."
-        learnMore="http://localhost:3001/apps"
+        learnMore={`${DASHBOARD_URL}/apps`}
       />
       <LeftSection
         imageURL="/images/coin.png"
         productName="Coin"
         productDesription="Buy direct mutual funds online, commission-free, delivered directly to your Demat account. Enjoy the investment experience on your Android and iOS devices."
-        tryDemo="http://localhost:3001/apps"
-        learnMore="http://localhost:3001/apps"
+        tryDemo={`${DASHBOARD_URL}/apps`}
+        learnMore={`${DASHBOARD_URL}/apps`}
         googlePlay="https://play.google.com/store/apps/details?id=com.zerodha.coin"
         appStore="https://apps.apple.com/in/app/coin-by-zerodha/id1392892554"
       />

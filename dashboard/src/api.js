@@ -1,10 +1,17 @@
 import axios from "axios";
 
-const API_BASE = process.env.REACT_APP_API_URL || "http://localhost:3002";
+const normalizeUrl = (url) => (url || "").replace(/\/+$/, "");
+
+const API_BASE = normalizeUrl(
+  process.env.REACT_APP_API_URL || "https://zerodha-project-1-xavt.onrender.com"
+);
+const FRONTEND_URL = normalizeUrl(
+  process.env.REACT_APP_FRONTEND_URL || "https://zerodha-project-2-fiwm.onrender.com"
+);
 
 const api = axios.create({
   baseURL: API_BASE,
-  timeout: 10000,
+  timeout: 45000,
 });
 
 api.interceptors.request.use((config) => {
@@ -15,5 +22,5 @@ api.interceptors.request.use((config) => {
   return config;
 });
 
-export { API_BASE };
+export { API_BASE, FRONTEND_URL };
 export default api;

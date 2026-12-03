@@ -1,6 +1,7 @@
 import React, { useState, useContext } from "react";
 import { Link, useLocation } from "react-router-dom";
 import GeneralContext from "./GeneralContext";
+import { FRONTEND_URL } from "../api";
 
 const Menu = () => {
   const location = useLocation();
@@ -107,7 +108,7 @@ const Menu = () => {
             </Link>
 
             <a
-              href="http://localhost:3000"
+              href={FRONTEND_URL}
               className="profile-menu-btn"
               style={{ textDecoration: "none", color: "inherit" }}
             >

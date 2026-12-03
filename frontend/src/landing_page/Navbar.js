@@ -1,5 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
+import { DASHBOARD_URL } from "../config";
 
 function Navbar() {
   return (
@@ -57,7 +58,7 @@ function Navbar() {
               <li className="nav-item ms-lg-2">
                 <a
                   className="nav-link text-primary fw-semibold"
-                  href="http://localhost:3001"
+                  href={DASHBOARD_URL}
                   target="_blank"
                   rel="noopener noreferrer"
                 >

@@ -1,5 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
+import { DASHBOARD_URL } from "../config";
 
 function Footer() {
   return (
@@ -25,12 +26,12 @@ function Footer() {
             <Link className="text-decoration-none text-muted d-block mb-2" to="/support">Contact us</Link>
             <Link className="text-decoration-none text-muted d-block mb-2" to="/support">Support portal</Link>
             <Link className="text-decoration-none text-muted d-block mb-2" to="/pricing">List of charges</Link>
-            <a className="text-decoration-none text-muted d-block mb-2" href="http://localhost:3001" target="_blank" rel="noopener noreferrer">Kite Web</a>
+            <a className="text-decoration-none text-muted d-block mb-2" href={DASHBOARD_URL} target="_blank" rel="noopener noreferrer">Kite Web</a>
           </div>
           <div className="col-md-3 mb-4">
             <p className="fw-semibold">Account</p>
             <Link className="text-decoration-none text-muted d-block mb-2" to="/signup">Open an account</Link>
-            <a className="text-decoration-none text-muted d-block mb-2" href="http://localhost:3001/funds" target="_blank" rel="noopener noreferrer">Fund transfer</a>
+            <a className="text-decoration-none text-muted d-block mb-2" href={`${DASHBOARD_URL}/funds`} target="_blank" rel="noopener noreferrer">Fund transfer</a>
             <Link className="text-decoration-none text-muted d-block mb-2" to="/pricing">Brokerage calculator</Link>
           </div>
         </div>

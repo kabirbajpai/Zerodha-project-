@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 function Team() {
   return (
@@ -14,6 +15,7 @@ function Team() {
         <div className="col-6 p-3 text-center">
           <img
             src="/images/brothers.jpg"
+            alt="Ankush Bajpai"
             style={{ borderRadius: "100%", width: "50%" }}
           />
           <h4 className="mt-5">Ankush Bajpai</h4>
@@ -31,8 +33,9 @@ function Team() {
           </p>
           <p>Playing basketball is his zen.</p>
           <p>
-            Connect on <a href="">Homepage</a> / <a href="">TradingQnA</a> /{" "}
-            <a href="">Twitter</a>
+            Connect on <Link to="/">Homepage</Link> /{" "}
+            <a href="https://tradingqna.com/" target="_blank" rel="noopener noreferrer">TradingQnA</a> /{" "}
+            <a href="https://x.com/zerodhaonline" target="_blank" rel="noopener noreferrer">Twitter</a>
           </p>
         </div>
       </div>

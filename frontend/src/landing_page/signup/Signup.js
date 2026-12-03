@@ -1,7 +1,5 @@
 import React, { useState } from "react";
-
-const API_BASE = process.env.REACT_APP_API_URL || "http://localhost:3002";
-const DASHBOARD_URL = process.env.REACT_APP_DASHBOARD_URL || "http://localhost:3001";
+import { API_BASE, DASHBOARD_URL } from "../../config";
 
 function Signup() {
   const [mode, setMode] = useState("signup"); // signup | login
